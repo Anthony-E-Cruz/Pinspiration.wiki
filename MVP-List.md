@@ -14,8 +14,8 @@
    * can be followed
 
 4. Images
-  * can be added to a collage
-  * can be commented on 
+   * can be added to a collage
+   * can be commented on 
 
 
   
