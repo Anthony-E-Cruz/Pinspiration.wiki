@@ -2,4 +2,20 @@
 
 1. Host application on Heroku 
 
-2. Usage 
+2. Access 
+   * Visitors will be able to access the app through
+      1. Demo login, which will mimic an actual account.
+      2. Account Creation, which will give users the ability to sign in and sign out.
+
+3. Collages
+   * Users will be able to create collages 
+   * collages can be populated by original or public content
+   * collages can be public or private
+   * can be followed
+
+4. Images
+  * can be added to a collage
+  * can be commented on 
+
+
+  
