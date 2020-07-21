@@ -26,7 +26,7 @@ id | integer | not null, primary key
 title | string | not null, unique
 description | string | not null
 uploader_id | integer | not null, foreign key
-collage_id | array | not null, foreign key
+collage_id | array | length: {minimum: 1}, foreign key
 
 **creator_id** references **users id**   
 **collage_id** references **collages id**
