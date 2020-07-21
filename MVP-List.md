@@ -8,7 +8,7 @@
       * Account Creation, which will give users the ability to sign in and sign out.
 
 3. Collages
-   * Users will be able to create collages 
+   * users will be able to create collages 
    * collages can be populated by original or public content
    * collages can be public or private
    * can be followed
