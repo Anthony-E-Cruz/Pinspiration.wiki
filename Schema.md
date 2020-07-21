@@ -25,7 +25,7 @@ Column Name | Data Type | Details
 id | integer | not null, primary key
 title | string | not null, unique
 description | string | not null
-creator_id | integer | not null, foreign key
+uploader_id | integer | not null, foreign key
 collage_id | integer | not null, foreign key
 
 **creator_id** references **users id**   
