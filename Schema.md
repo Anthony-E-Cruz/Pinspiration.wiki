@@ -16,7 +16,7 @@ title | string | not null, unique
 description | string | not null
 creator_id | integer | not null, unique
 
-creator_id references users id
+**creator_id** references **users id**
 
 ## Images
 Column Name | Data Type | Details 
@@ -27,5 +27,5 @@ description | string | not null
 creator_id | integer | not null, foreign key
 collage_id | integer | not null, foreign key
 
-creator_id references users id
-collage_id references collages id 
+**creator_id** references **users id**   
+**collage_id** references **collages id**
