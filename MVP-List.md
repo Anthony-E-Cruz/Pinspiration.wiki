@@ -4,8 +4,8 @@
 
 2. Access 
    * Visitors will be able to access the app through
-      1. Demo login, which will mimic an actual account.
-      2. Account Creation, which will give users the ability to sign in and sign out.
+      * Demo login, which will mimic an actual account.
+      * Account Creation, which will give users the ability to sign in and sign out.
 
 3. Collages
    * Users will be able to create collages 
@@ -18,14 +18,14 @@
    * can be commented on 
 
 5. Home page feed
-  * home page will populate with public images 
-  * images can be viewed by clicking 
+   * home page will populate with public images 
+   * images can be viewed by clicking 
 
 6. Notifications
-  * users will receive notifications for images posted to collages followed
+   * users will receive notifications for images posted to collages followed
 
 7. Private Collages
-  * can only be viewed by creator and specified users
+   * can only be viewed by creator and specified users
 
 
   
