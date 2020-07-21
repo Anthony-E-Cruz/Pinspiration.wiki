@@ -34,6 +34,14 @@
         title: "Modern Workstation",  
         Description: "minimalist design with hardwood mahogany desk",  
       }  
-    }  
+    }
+    ui: {
+      loading: true/false,
+    }
+    errors: {
+      signIn: [invalid login credentials],
+      collageForm: [description cannot be blank],
+      ImageForm: [description cannot be blank],
+    }
   }  
 }  
