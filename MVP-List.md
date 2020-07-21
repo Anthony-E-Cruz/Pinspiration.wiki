@@ -17,5 +17,15 @@
    * can be added to a collage
    * can be commented on 
 
+5. Home page feed
+  * home page will populate with public images 
+  * images can be viewed by clicking 
+
+6. Notifications
+  * users will receive notifications for images posted to collages followed
+
+7. Private Collages
+  * can only be viewed by creator and specified users
+
 
   
