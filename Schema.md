@@ -15,6 +15,7 @@ id | integer | not null, primary key
 title | string | not null, unique
 description | string | not null
 creator_id | integer | not null, unique
+private | boolean | not null
 
 **creator_id** references **users id**
 
