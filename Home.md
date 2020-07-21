@@ -1,1 +1,1 @@
-Welcome to the Pintrest_Clone wiki!
+Welcome to the Pinspiration wiki!
