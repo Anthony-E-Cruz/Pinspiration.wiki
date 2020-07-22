@@ -5,8 +5,6 @@
 
 ## API Endpoints
 
-***
-
 ### Users
 * GET /api/users - returns user information of user collages 
 * POST /api/users - sign up
@@ -23,8 +21,11 @@
 * DELETE /api/collages/:id - remove a collage
 
 ### images
-* GET /api/images
-
+* GET /api/images - returns relevant images (filtered by data / params)
+* GET /api/images/:id - returns image
+* POST /api/images - creates an image belonging to a collage 
+* PATCH /api/images/:id - edit an image
+* DELETE /api/images/:id - remove an image
 
 
 
