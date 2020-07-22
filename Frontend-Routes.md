@@ -16,11 +16,11 @@ The routes listed below will render within main content.
 * /users/:userID
   * ProfileComponent
   * CollageIndex
+* /Collages/new 
+  * CollageForm
 * /Collages/:collageID
   * CollageComponent 
   * ImageShow for Collage
-* /Collages/new 
-  * CollageForm
 * /images/new
   * Image upload form
 * /images/:imageID
