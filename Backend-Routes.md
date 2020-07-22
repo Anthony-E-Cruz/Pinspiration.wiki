@@ -17,15 +17,15 @@
 * GET /api/collages - returns relevant collages (filtered by data / params)
 * GET /api/collages/:id - returns collage
 * POST /api/collages - creates a collage
-* PATCH /api/collages/:id - edit a collage
-* DELETE /api/collages/:id - remove a collage
+* PATCH /api/collages/:id - edits a collage
+* DELETE /api/collages/:id - removes a collage
 
 ### images
 * GET /api/images - returns relevant images (filtered by data / params)
 * GET /api/images/:id - returns image
 * POST /api/images - creates an image belonging to a collage 
-* PATCH /api/images/:id - edit an image
-* DELETE /api/images/:id - remove an image
+* PATCH /api/images/:id - edits an image
+* DELETE /api/images/:id - removes an image
 
 
 
