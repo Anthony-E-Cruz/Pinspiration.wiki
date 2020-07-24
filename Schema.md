@@ -28,5 +28,5 @@ description | string | not null
 uploader_id | integer | not null, indexed, foreign key
 collage_id | array | length: {minimum: 1}, indexed, foreign key
 
-**creator_id** references **users id**   
-**collage_id** references **collages id**
+* **creator_id** references **users**   
+* **collage_id** references **collages**
