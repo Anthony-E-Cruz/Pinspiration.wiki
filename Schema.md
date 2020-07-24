@@ -34,3 +34,4 @@ collage_id | array | length: {minimum: 1}, indexed, foreign key
 
 * **creator_id** references **users**   
 * **collage_id** references **collages**
+* indexed on [:uploader_id, :collage_id]
