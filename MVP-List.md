@@ -7,7 +7,7 @@ Pinspiration is an image based social media platform that allows users to curate
 I  * Users can use a demo login, which will mimic an actual account.
    * Users can't access certain features without logging in(creating collages or posting images)
 
-3. Profile
+3. Profile (2 days)
    * Users will have a profile with image icon
    * Profile will include description of that user
 
