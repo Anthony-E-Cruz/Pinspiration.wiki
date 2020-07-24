@@ -7,22 +7,25 @@
 The routes listed below will render within main content.
 
 * /
-  * Home page discover feed 
-  * Modal appears on scroll down
+  * Splash
 * /login
   * SessionForm 
 * /signup
   * SignupForm
+* /feed
+  * CollageIndex
+    * CollageIndexItem
 * /users/:userID
   * ProfileComponent
   * CollageIndex
+    * CollageIndexItem
 * /Collages/new 
   * CollageForm
 * /Collages/:collageID
   * CollageComponent 
   * ImageShow for Collage
 * /images/new
-  * Image upload form
+  * ImageUploadForm
 * /images/:imageID
   * ImageShow
   
