@@ -1,31 +1,28 @@
 Pinspiration is an image based social media platform that allows users to curate public or private collages of images that were found on the platform or uploaded by that user. Collages can either be public or private. Users can follow public boards. 
 
-1. Host application on Heroku 
+1. Host application on Heroku (1 day)
 
-2. Access 
-   * Visitors will be able to access the app through
-      * Demo login, which will mimic an actual account.
-      * Account Creation, which will give users the ability to sign in and sign out.
+2. User auth (2 days)
+   * Users can sign up, log in, and log out
+I  * Users can use a demo login, which will mimic an actual account.
+   * Users can't access certain features without logging in(creating collages or posting images)
 
-3. Collages
+3. Profile
+   * Users will have a profile with image icon
+   * Profile will include description of that user
+
+4. Collages (2 days)
    * users will be able to create collages 
-   * collages can be populated by original or public content
+   * images can be added to collages 
    * collages can be public or private
    * can be followed
 
-4. Images
-   * can be added to a collage
-   * can be commented on 
-
-5. Home page feed
+5. Home page feed (2 days)
    * home page will populate with public images 
    * images can be viewed by clicking 
 
-6. Notifications
+6. Follows (2 days)
+   * Users can follow collages 
    * users will receive notifications for images posted to collages followed
 
-7. Private Collages
-   * can only be viewed by creator and specified users
-
-
-  
+7. Production README (.5 days)
