@@ -17,7 +17,7 @@ description | string | not null
 creator_id | integer | not null, unique
 private | boolean | not null
 
-**creator_id** references **users**
+* **creator_id** references **users**
 
 ## Images
 Column Name | Data Type | Details 
