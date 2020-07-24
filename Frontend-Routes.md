@@ -15,7 +15,7 @@ The routes listed below will render within main content.
 * /feed
   * CollageIndex
     * CollageIndexItem
-* /users/:userID
+* /users/:userId
   * ProfileComponent
   * CollageIndex
     * CollageIndexItem
