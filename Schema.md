@@ -1,5 +1,5 @@
 # Database Schema 
-## Users 
+## users 
 Column Name | Data Type | Details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -11,7 +11,7 @@ session_token | string | not null, indexed, unique
 * indexed on email, unique: true
 * indexed on session_token, unique: true
 
-## Collages 
+## collages 
 Column Name | Data Type | Details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -23,7 +23,7 @@ private | boolean | not null
 * **creator_id** references **users**
 * indexed on creator_id
 
-## Images
+## images
 Column Name | Data Type | Details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
