@@ -60,7 +60,7 @@
       loading: true/false,
     }
     errors: {
-      signIn: [invalid login credentials],
+      session: [invalid login credentials],
       collageForm: [description cannot be blank],
       imageForm: [description cannot be blank],
     }
