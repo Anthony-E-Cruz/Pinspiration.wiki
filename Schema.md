@@ -1,6 +1,6 @@
 # Database Schema 
 ## users 
-Column Name | Data Type | Details 
+column Name | data Type | details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 username | string | not null, indexed, unique
@@ -12,7 +12,7 @@ session_token | string | not null, indexed, unique
 * indexed on session_token, unique: true
 
 ## collages 
-Column Name | Data Type | Details 
+column Name | data Type | details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 title | string | not null, unique
@@ -24,7 +24,7 @@ private | boolean | not null
 * indexed on creator_id
 
 ## images
-Column Name | Data Type | Details 
+column Name | data Type | details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 title | string | not null, unique
