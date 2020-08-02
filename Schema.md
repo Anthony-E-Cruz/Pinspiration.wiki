@@ -11,7 +11,7 @@ session_token | string | not null, indexed, unique
 * indexed on email, unique: true
 * indexed on session_token, unique: true
 
-## collages 
+## boards 
 column Name | data Type | details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -23,14 +23,14 @@ private | boolean | not null
 * **creator_id** references **users**
 * indexed on creator_id
 
-## images
+## pins
 column Name | data Type | details 
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 title | string | not null, unique
 description | string | not null
 uploader_id | integer | not null, indexed, foreign key
-collage_id | array | length: {minimum: 1}, indexed, foreign key
+board_id | array | length: {minimum: 1}, indexed, foreign key
 
 * **creator_id** references **users**   
 * **collage_id** references **collages**
