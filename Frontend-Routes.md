@@ -17,15 +17,15 @@ The routes listed below will render within main content.
     * CollageIndexItem
 * /users/:userId
   * ProfileComponent
-  * CollageIndex
-    * CollageIndexItem
-* /Collages/new 
-  * CollageForm
-* /Collages/:collageID
-  * CollageComponent 
-  * ImageShow for Collage
-* /images/new
+  * BoardIndex
+    * BoardIndexItem
+* /boards/new 
+  * BoardForm
+* /boards/:boardID
+  * BoardComponent 
+  * PinShow for Boards
+* /pin/new
   * ImageUploadForm
-* /images/:imageID
-  * ImageShow
+* /pins/:pinID
+  * PinShow
   
