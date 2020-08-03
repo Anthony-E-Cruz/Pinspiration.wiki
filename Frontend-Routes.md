@@ -13,8 +13,8 @@ The routes listed below will render within main content.
 * /signup
   * SignupForm
 * /feed
-  * CollageIndex
-    * CollageIndexItem
+  * BoardIndex
+    * BoardIndexItem
 * /users/:userId
   * ProfileComponent
   * BoardIndex
