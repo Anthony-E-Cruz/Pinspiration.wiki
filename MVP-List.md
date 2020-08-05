@@ -15,12 +15,12 @@ I  * Users can use a demo login, which will mimic an actual account.
    * users will be able to create collages with description
    * images with description can be added to collages 
 
-6. Follows (08/03/2020 2 days)
-   * Users can follow collages 
-   * users will receive notifications for images posted to collages followed
-
 5. Discover feed on home page (08/05/2020 1.5 days)
    * home page will populate with public images 
    * images can be viewed by clicking 
+
+6. Follows (08/03/2020 2 days)
+   * Users can follow collages 
+   * users will receive notifications for images posted to collages followed
 
 7. Production README (08/06/2020 .5 days)
